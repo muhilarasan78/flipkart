@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flipkart</title>
+  <link rel="icon" href="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/logo_lite-cbb357.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">Flipkart</div>
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Search for products..." />
+      <button onclick="searchProduct()">Search</button>
+    </div>
+    <div class="login">Login</div>
+    <div class="cart">Cart: <span id="cartCount">0</span></div>
+  </div>
+
+  <div class="products" id="productList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
